@@ -32,11 +32,11 @@ I'm a developer focused on **full-stack development**, **backend logic**, and bu
 const david = {
   role:       "Full-Stack Developer",
   focus:      ["Backend logic", "Scalable apps", "Clean UI-to-database details"],
-  frontend:   ["HTML", "CSS", "JavaScript", "React"],
-  backend:    ["Python", "Flask", "Django", "PostgreSQL"],
+  frontend:   ["HTML", "CSS", "JavaScript", "TypeScript", "React"],
+  backend:    ["Python", "Flask", "Django", "Express.js", "PostgreSQL"],
   tools:      ["Git", "Linux"],
   principle:  "Learn by shipping.",
-  currentlyLevelingUp: ["TypeScript", "Docker", "System Design"], // Edit this list
+  currentlyLevelingUp: ["Docker", "System Design"], // Edit this list
   askMeAbout: ["Building REST APIs", "Database design", "Turning ideas into products"],
   isAlwaysBuilding: true,
 };
@@ -50,11 +50,11 @@ const david = {
 <table align="center">
   <tr>
     <td align="center"><img src="./assets/icons/frontend.svg" width="20" height="20" alt="" /> <b>Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" alt="HTML5, CSS3, JavaScript, React" /></td>
+    <td><img src="https://skillicons.dev/icons?i=html,css,js,ts,react&theme=dark" alt="HTML5, CSS3, JavaScript, TypeScript, React" /></td>
   </tr>
   <tr>
     <td align="center"><img src="./assets/icons/backend.svg" width="20" height="20" alt="" /> <b>Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=python,flask,django&theme=dark" alt="Python, Flask, Django" /></td>
+    <td><img src="https://skillicons.dev/icons?i=python,flask,django,express&theme=dark" alt="Python, Flask, Django, Express.js" /></td>
   </tr>
   <tr>
     <td align="center"><img src="./assets/icons/database.svg" width="20" height="20" alt="" /> <b>Database</b></td>
